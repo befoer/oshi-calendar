@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "canvas": {
+    "width": 1380,
+    "height": 2000,
+    "backgroundColor": "#F2F2F2",
+    "layoutMode": "gravity",
+    "templateId": "custom",
+    "contentBounds": {
+      "left": 0,
+      "top": 0,
+      "right": 1,
+      "bottom": 1,
+      "rotation": 0
+    },
+    "labelSettings": {
+      "showCategoryNodes": false,
+      "showCategoryText": true,
+      "showLabelText": false,
+      "showImages": true,
+      "categoryStrokeWidth": 2,
+      "labelStrokeWidth": 1,
+      "fillOpacity": 1,
+      "fontFamily": "sans",
+      "fontWeight": 600,
+      "localFontId": null,
+      "localFontName": null,
+      "colorOverride": "#000000",
+      "textColorOverride": "#EBEBEB"
+    }
+  },
+  "profile": {
+    "subTemplateId": null,
+    "nickname": "我的昵称",
+    "gender": "none",
+    "labels": [
+      {
+        "id": "profile-label-location",
+        "type": "location",
+        "content": "",
+        "maxLength": 8
+      },
+      {
+        "id": "profile-label-job",
+        "type": "job",
+        "content": "",
+        "maxLength": 8
+      },
+      {
+        "id": "profile-label-mbti",
+        "type": "mbti",
+        "content": "",
+        "maxLength": 8
+      },
+      {
+        "id": "profile-label-expansion",
+        "type": "expansion",
+        "content": "",
+        "maxLength": 8
+      }
+    ],
+    "avatarVisible": true,
+    "nicknameVisible": true,
+    "visibleLabelCount": 0,
+    "textBlockContent": "",
+    "textBlockVisible": true,
+    "customTexts": []
+  },
+  "decoration": {
+    "templateBackgroundVisible": true,
+    "presetIds": [],
+    "patterns": [],
+    "pattern": null,
+    "frames": [],
+    "images": [],
+    "layerOrder": [
+      "data"
+    ],
+    "hiddenLayerIds": []
+  }
+}

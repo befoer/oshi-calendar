@@ -1,0 +1,47 @@
+{
+  "name": "kano-plugin-oshi-calendar",
+  "version": "1.1.17",
+  "type": "module",
+  "description": "推日｜管理角色生日与 Tag，浏览节日节气，安排创作任务和年度选题，支持 AI 控制、作品归档、JSON 备份与 ICS 导出。",
+  "author": "烧猫定食",
+  "license": "UNLICENSED",
+  "keywords": [
+    "kano-plugin"
+  ],
+  "kano": {
+    "manifest": "plugin.json"
+  },
+  "files": [
+    "plugin.json",
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node node_modules/typescript/bin/tsc --noEmit && node build.mjs",
+    "test": "node test.mjs",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "date-fns": "4.4.0",
+    "dexie": "4.4.6",
+    "dexie-react-hooks": "1.1.7",
+    "esbuild": "0.28.2",
+    "lucide-react": "0.468.0",
+    "lunar-javascript": "1.7.7",
+    "playwright": "1.64.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "typescript": "5.7.3",
+    "zod": "3.25.76"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/befoer/oshi-calendar.git",
+    "directory": "kano-plugin"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "manifestVersion": 1,
+  "id": "oshi-calendar",
+  "name": "推日 · 创作日历",
+  "version": "1.1.17",
+  "description": "推日｜管理角色生日与 Tag，浏览节日节气，安排创作任务和年度选题，支持 AI 控制、作品归档、JSON 备份与 ICS 导出。",
+  "engines": {
+    "kano": "^1.1.4",
+    "pluginSdk": "^1.4.0"
+  },
+  "runtime": {
+    "entry": "./dist/entry.js"
+  },
+  "permissions": {
+    "http": true,
+    "shell": [
+      "openExternal"
+    ]
+  },
+  "keywords": [
+    "kano-plugin"
+  ],
+  "author": "烧猫定食"
+}

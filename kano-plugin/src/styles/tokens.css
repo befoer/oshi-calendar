@@ -1,0 +1,183 @@
+/* 本机 Kano 的默认配色，在独立预览或手动切换明暗时使用。
+   嵌入时由 entry.js 同步宿主当前生效的同名变量。 */
+:root {
+  color-scheme: light;
+  --kano-surface-nav: #f7f7f8;
+  --kano-surface-workspace: #ffffff;
+  --kano-surface-group: #ffffff;
+  --kano-surface-subtle: #f7f7f8;
+  --kano-surface-inset: #eeeef1;
+  --kano-surface-overlay: #ffffff;
+  --kano-accent: #5865f2;
+  --kano-accent-hover: #4752c4;
+  --kano-accent-foreground: #ffffff;
+  --kano-focus-ring: #777780;
+  --kano-segmented-track: #f3f3f4;
+  --kano-segmented-thumb: #ffffff;
+  --kano-segmented-border: #e1e1e5;
+  --kano-segmented-shadow: 0 2px 8px rgb(18 18 20 / 6%);
+  --kano-text-base: #242426;
+  --kano-text-secondary: #626269;
+  --kano-text-muted: #6b6b73;
+  --kano-text-description: #85858b;
+  --kano-text-link: #4552c7;
+  --kano-border: rgb(24 24 27 / 11%);
+  --kano-border-light: rgb(24 24 27 / 7%);
+  --kano-border-control: #d7d7dc;
+  --kano-border-control-hover: #a3a3ad;
+  --kano-bg-hover: rgb(24 24 27 / 4%);
+  --kano-bg-selected: rgb(24 24 27 / 7.5%);
+  --kano-bg-selected-hover: rgb(24 24 27 / 10%);
+  --kano-bg-pressed: rgb(24 24 27 / 12%);
+  --kano-action-bg: #242426;
+  --kano-action-hover: #3b3b3f;
+  --kano-action-active: #101012;
+  --kano-action-fg: #ffffff;
+  --kano-button-secondary-bg: #f3f3f4;
+  --kano-button-secondary-hover: #e8e8e8;
+  --kano-button-secondary-active: #dedee0;
+  --kano-success: #3e704a;
+  --kano-warning: #7b5d39;
+  --kano-danger: #9d433b;
+  --kano-info: #4552c7;
+  --kano-warning-dot: #b37824;
+  --kano-running-dot: #268ae0;
+  --kano-success-dot: #299f51;
+  --kano-danger-dot: #d64343;
+  --kano-danger-solid: #a63f36;
+  --kano-danger-solid-hover: #90362e;
+  --kano-danger-solid-fg: #ffffff;
+  --kano-overlay-mask: rgb(18 18 20 / 32%);
+  --kano-shadow-card: 0 1px 2px rgb(18 18 20 / 4%);
+  --kano-highlight-inset: inset 0 1px 0 transparent;
+  --kano-shadow-sm: 0 1px 3px rgb(18 18 20 / 6%);
+  --kano-shadow-md: 0 6px 24px rgb(18 18 20 / 10%);
+  --kano-shadow-lg: 0 16px 48px rgb(18 18 20 / 14%);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --kano-surface-nav: #1a1a1d;
+  --kano-surface-workspace: #212124;
+  --kano-surface-group: #29292d;
+  --kano-surface-subtle: #2c2c30;
+  --kano-surface-inset: #323237;
+  --kano-surface-overlay: #303034;
+  --kano-accent: #a0a8ff;
+  --kano-accent-hover: #b5bbff;
+  --kano-accent-foreground: #202022;
+  --kano-focus-ring: #a3a3ad;
+  --kano-segmented-track: #1b1b1d;
+  --kano-segmented-thumb: #36363a;
+  --kano-segmented-border: #505057;
+  --kano-segmented-shadow: 0 2px 8px rgb(0 0 0 / 20%);
+  --kano-text-base: #ececee;
+  --kano-text-secondary: #adadb5;
+  --kano-text-muted: #96969f;
+  --kano-text-description: #92929c;
+  --kano-text-link: #a0a8ff;
+  --kano-border: rgb(255 255 255 / 12%);
+  --kano-border-light: rgb(255 255 255 / 7%);
+  --kano-border-control: #48484e;
+  --kano-border-control-hover: #71717a;
+  --kano-bg-hover: rgb(255 255 255 / 5%);
+  --kano-bg-selected: rgb(255 255 255 / 8.5%);
+  --kano-bg-selected-hover: rgb(255 255 255 / 11%);
+  --kano-bg-pressed: rgb(255 255 255 / 14%);
+  --kano-action-bg: #ececee;
+  --kano-action-hover: #d5d5da;
+  --kano-action-active: #bfbfc7;
+  --kano-action-fg: #202022;
+  --kano-button-secondary-bg: #303033;
+  --kano-button-secondary-hover: #3b3b3f;
+  --kano-button-secondary-active: #45454a;
+  --kano-success: #6cb17b;
+  --kano-warning: #c09664;
+  --kano-danger: #d8847b;
+  --kano-info: #a0a8ff;
+  --kano-warning-dot: #db932e;
+  --kano-running-dot: #5caaf6;
+  --kano-success-dot: #35c264;
+  --kano-danger-dot: #f7796d;
+  --kano-danger-solid: #b4473d;
+  --kano-danger-solid-hover: #9e3d34;
+  --kano-overlay-mask: rgb(0 0 0 / 52%);
+  --kano-shadow-card: 0 1px 2px transparent;
+  --kano-highlight-inset: inset 0 1px 0 rgb(255 255 255 / 4%);
+  --kano-shadow-sm: 0 1px 3px rgb(0 0 0 / 12%);
+  --kano-shadow-md: 0 6px 24px rgb(0 0 0 / 24%);
+  --kano-shadow-lg: 0 16px 48px rgb(0 0 0 / 32%);
+}
+
+:root {
+  --font-ui:
+    "Noto Sans SC", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei UI",
+    "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-num:
+    "M PLUS Rounded 1c", "Noto Sans SC", "Microsoft YaHei UI", sans-serif;
+  --font-hand: "LXGW WenKai Lite", "LXGW WenKai", var(--font-ui);
+
+  --bg: var(--kano-surface-workspace);
+  --bg-tint: var(--kano-surface-inset);
+  --surface: var(--kano-surface-group);
+  --surface-2: var(--kano-surface-subtle);
+  --surface-3: var(--kano-surface-inset);
+  --overlay: var(--kano-overlay-mask);
+  --ink: var(--kano-text-base);
+  --text: var(--kano-text-base);
+  --muted: var(--kano-text-secondary);
+  --faint: var(--kano-text-description);
+  --line: var(--kano-border);
+  --line-strong: var(--kano-border-control);
+  --primary: var(--kano-accent);
+  --primary-hover: var(--kano-accent-hover);
+  --primary-soft: var(--kano-bg-selected);
+  --primary-ink: var(--kano-text-link);
+  --on-primary: var(--kano-accent-foreground);
+  --action: var(--kano-action-bg);
+  --action-hover: var(--kano-action-hover);
+  --on-action: var(--kano-action-fg);
+  --accent: var(--kano-accent);
+  --accent-strong: var(--kano-accent);
+  --accent-deep: var(--kano-text-link);
+  --accent-soft: color-mix(in srgb, var(--accent) 12%, transparent);
+  --on-accent: var(--kano-accent-foreground);
+  --star: var(--kano-warning-dot);
+
+  /* 事件类别使用 Kano 的强调色和状态色，浅底标签使用同色系深色文字。 */
+  --c-birthday: var(--kano-accent);
+  --c-birthday-soft: var(--accent-soft);
+  --c-birthday-ink: var(--kano-text-link);
+  --c-holiday: var(--kano-running-dot);
+  --c-holiday-soft: color-mix(in srgb, var(--c-holiday) 12%, transparent);
+  --c-holiday-ink: color-mix(in srgb, var(--c-holiday) 63%, var(--ink));
+  --c-custom: var(--kano-warning-dot);
+  --c-custom-soft: color-mix(in srgb, var(--c-custom) 12%, transparent);
+  --c-custom-ink: var(--kano-warning);
+  --c-task: var(--kano-success);
+  --c-task-soft: color-mix(in srgb, var(--c-task) 11%, transparent);
+  --c-task-ink: var(--kano-success);
+  --c-done: var(--kano-success-dot);
+  --c-done-soft: color-mix(in srgb, var(--c-done) 10%, transparent);
+  --c-done-ink: var(--kano-success);
+  --c-danger: var(--kano-danger-dot);
+  --c-danger-soft: color-mix(in srgb, var(--c-danger) 11%, transparent);
+  --c-danger-ink: var(--kano-danger);
+
+  --shadow-sm: var(--kano-shadow-card), var(--kano-highlight-inset);
+  --shadow-md: var(--kano-shadow-sm);
+  --shadow-lg: var(--kano-shadow-lg);
+  --ring: 0 0 0 3px color-mix(in srgb, var(--kano-focus-ring) 25%, transparent);
+
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* ---- 布局尺寸 ---- */
+  --rail-w: 88px;
+  --topbar-h: 68px;
+  --content-max: 1360px;
+}
